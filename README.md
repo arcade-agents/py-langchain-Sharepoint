@@ -185,6 +185,29 @@ Final Answer: The Marketing site has these pages (top results). I retrieved the 
 
 If anything about the user’s request is ambiguous (site identity, drive choice, keywords), ask one short clarifying question before calling tools. Use the ReAct Thought/Action/Observation/Final Answer format consistently.
 
+## Human-in-the-Loop Confirmation
+
+The following tools require human confirmation before execution:
+
+- `Sharepoint_AddWorksheet`
+- `Sharepoint_CopyItem`
+- `Sharepoint_CreateFolder`
+- `Sharepoint_CreatePresentation`
+- `Sharepoint_CreateShareLink`
+- `Sharepoint_CreateSlide`
+- `Sharepoint_CreateTwoContentSlide`
+- `Sharepoint_CreateWordDocument`
+- `Sharepoint_CreateWorkbook`
+- `Sharepoint_DeleteItem`
+- `Sharepoint_DeleteWorksheet`
+- `Sharepoint_InsertTextAtEndOfWordDocument`
+- `Sharepoint_MoveItem`
+- `Sharepoint_RenameWorksheet`
+- `Sharepoint_SetSlideNotes`
+- `Sharepoint_UpdateCell`
+- `Sharepoint_UpdateRange`
+
+
 ## Getting Started
 
 1. Create and activate a virtual environment
